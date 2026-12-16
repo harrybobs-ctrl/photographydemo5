@@ -1,0 +1,98 @@
+[
+  {
+    "slug": "wedding-photography",
+    "name": "Weddings",
+    "filter": "Weddings",
+    "kicker": "Royal Nuptials & Destination Romance",
+    "short": "Cinematic storytelling for grand wedding ceremonies, candid moments, and joyful celebrations.",
+    "cover": "DSC00214",
+    "title": "Wedding Photography in {city}",
+    "intro": "From the nalangu and muhurtham to the reception lights, we document every ritual of your Tamil wedding with a calm, cinematic eye. Candid emotion, traditional portraits and film-style highlights, delivered as an heirloom album your family will open for generations.",
+    "included": ["Candid & traditional wedding photography", "Cinematic wedding film and highlights", "Muhurtham, reception and ritual coverage", "Pre-wedding and engagement add-ons", "Premium handcrafted wedding albums", "Online gallery for family and guests"],
+    "related": ["outdoor-photoshoot", "special-collections", "festival-and-event-photography"]
+  },
+  {
+    "slug": "maternity-photography",
+    "name": "Maternity",
+    "filter": "Maternity",
+    "kicker": "Sculptural & Ethereal Fine Art",
+    "short": "Honouring the grace of motherhood through monochrome, flowing silk drapery, and soft painterly light.",
+    "cover": "DSC03900",
+    "title": "Maternity Photography in {city}",
+    "intro": "A calm, guided studio or outdoor session timed for the third trimester. Gowns, silk drapes and floral crowns are styled for you, with gentle posing that keeps mother and baby comfortable from start to finish.",
+    "included": ["Studio and outdoor maternity sessions", "Gowns, drapes and floral styling", "Couple and family portraits", "Fine art monochrome edits", "Seemantham / valaikappu coverage", "Framed prints and keepsake albums"],
+    "related": ["kids-and-baby-photography", "outdoor-photoshoot", "wedding-photography"]
+  },
+  {
+    "slug": "modeling-portfolio-shoot",
+    "name": "Modeling Shoot",
+    "filter": "Modeling Shoot",
+    "kicker": "Haute Couture & Runway Editorial",
+    "short": "High-fashion editorial campaigns, model portfolio books, and style stories.",
+    "cover": "DSC04834",
+    "title": "Modeling & Portfolio Shoot in {city}",
+    "intro": "Editorial portfolio sessions for models, actors, designers and brands. We plan the looks, lighting and locations together, then deliver magazine-grade retouched frames ready for agencies and social media.",
+    "included": ["Model portfolio and comp cards", "Designer and boutique lookbooks", "Studio lighting and location shoots", "Creative direction and mood boards", "High-end skin and colour retouching", "Social-media ready crops"],
+    "related": ["outdoor-photoshoot", "special-collections", "maternity-photography"]
+  },
+  {
+    "slug": "kids-and-baby-photography",
+    "name": "Kids & Babies",
+    "filter": "Kids & Babies",
+    "kicker": "Heirloom Childhood & Baby Portraiture",
+    "short": "Fine art portraiture capturing pure innocence, tender newborn smiles, and timeless childhood memories.",
+    "cover": "DSC08703",
+    "title": "Kids & Baby Photography in {city}",
+    "intro": "Newborn, milestone and birthday sessions run at your baby's pace, with safe posing, warm studio light and props chosen for your family. We also cover naming, ear-piercing and first-birthday ceremonies at home or in temple.",
+    "included": ["Newborn and milestone sessions", "Cake smash and birthday shoots", "Naming and ear-piercing ceremonies", "Family portraits with siblings", "Safe, baby-led posing", "Heirloom prints and albums"],
+    "related": ["maternity-photography", "pet-photography", "festival-and-event-photography"]
+  },
+  {
+    "slug": "outdoor-photoshoot",
+    "name": "Outdoor Shoots",
+    "filter": "Outdoor Shoots",
+    "kicker": "Golden Hour & Cinematic Landscapes",
+    "short": "Environmental portraiture blending human elegance with breathtaking natural backdrops.",
+    "cover": "DSC01520",
+    "title": "Outdoor & Pre-Wedding Shoot in {city}",
+    "intro": "Pre-wedding, couple and portrait sessions at golden hour, from hill stations and tea estates to beaches and heritage streets. We scout the location, plan the light and guide every pose so the story feels natural.",
+    "included": ["Pre-wedding and couple shoots", "Hill station and beach locations", "Golden-hour and dawn sessions", "Outfit and location planning", "Save-the-date reels", "Drone frames where permitted"],
+    "related": ["wedding-photography", "special-collections", "modeling-portfolio-shoot"]
+  },
+  {
+    "slug": "special-collections",
+    "name": "Special Collections",
+    "filter": "Special Collections",
+    "kicker": "Kerala Backwaters & Privé Expressions",
+    "short": "Artistic experiments, backwater serenity series, chiaroscuro shadow studies, and gallery exhibits.",
+    "cover": "DSC05162",
+    "title": "Fine Art & Travel Photography",
+    "intro": "Personal fine art and travel series: Kerala backwaters, Munnar tea slopes, temple heritage and light studies. These collections are available as gallery prints and inspire the destination shoots we plan for couples.",
+    "included": ["Destination and travel series", "Fine art gallery prints", "Heritage and architecture studies", "Commissioned art projects", "Hotel and resort imagery", "Limited-edition print runs"],
+    "related": ["outdoor-photoshoot", "wedding-photography", "modeling-portfolio-shoot"]
+  },
+  {
+    "slug": "pet-photography",
+    "name": "Pets",
+    "filter": "Pets",
+    "kicker": "Paws & Portraits",
+    "short": "Heartfelt pet portraits that capture the personality and love of your furry family members.",
+    "cover": "DSC03513",
+    "title": "Pet Photography in {city}",
+    "intro": "Relaxed sessions at home, in the park or in studio, with treats, patience and plenty of play. We capture your pet's personality on its own and together with the family who loves it.",
+    "included": ["At-home and park sessions", "Pet and family portraits", "Action and play frames", "Studio portraits with backdrops", "Memorial and tribute sessions", "Prints, canvases and albums"],
+    "related": ["kids-and-baby-photography", "outdoor-photoshoot", "maternity-photography"]
+  },
+  {
+    "slug": "festival-and-event-photography",
+    "name": "Festival {city}",
+    "filter": "Festival",
+    "kicker": "Culture, Colour & Celebration",
+    "short": "A vibrant visual diary of {city}'s festival spirit, with colours, celebrations and culture captured through our lens.",
+    "cover": "DSC08519",
+    "title": "Festival & Event Photography in {city}",
+    "intro": "Temple festivals, cultural programmes, corporate events, birthdays and family functions, covered with the same storytelling we bring to weddings. Fast turnaround so you can share the best moments the next day.",
+    "included": ["Temple and cultural festivals", "Corporate and college events", "Birthday and family functions", "Puberty and house-warming ceremonies", "Live event highlight reels", "Next-day preview gallery"],
+    "related": ["wedding-photography", "kids-and-baby-photography", "special-collections"]
+  }
+]

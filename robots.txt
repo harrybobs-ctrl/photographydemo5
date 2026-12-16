@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://harrybobs-ctrl.github.io/photographydemo5/sitemap.xml

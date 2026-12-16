@@ -1,0 +1,408 @@
+{
+  "source": "Owner's image library on Cloudinary (cloud: yrvv7xce), the same library used by pradeepphotography.in. Images are owned by the business; no stock images are used.",
+  "urlPattern": "https://res.cloudinary.com/yrvv7xce/image/upload/f_auto,q_auto:good,c_limit,w_<width>/<publicId>",
+  "resolution": "Served responsively at 480–2000px wide (lightbox loads 2000px).",
+  "sharedMedia": {
+    "heroVideo": {
+      "url": "https://www.pradeepphotography.in/images/hero%20video/Pradeep%20Rec%20Glimpse.mp4",
+      "usedOn": [
+        "Home hero"
+      ],
+      "note": "Owner's showreel, hosted on pradeepphotography.in."
+    },
+    "aboutImage": {
+      "publicId": "pradeep-photo",
+      "usedOn": [
+        "Home about",
+        "About page"
+      ]
+    },
+    "logo": {
+      "publicId": "pradeep-logo",
+      "usedOn": [
+        "Header",
+        "Footer",
+        "Menu"
+      ],
+      "note": "Shown only for the 'pradeep' client; other clients get a camera icon unless they set their own logo."
+    }
+  },
+  "services": [
+    {
+      "service": "Weddings",
+      "page": "services/wedding-photography/",
+      "cover": "DSC00214",
+      "match": "exact",
+      "images": [
+        {
+          "publicId": "DSC00214",
+          "title": "The Golden Nuptial Vows",
+          "alt": "The Golden Nuptial Vows: A royal exchange of vows captured in dramatic natural sunset light",
+          "exif": "f/1.4 • 1/1000s"
+        },
+        {
+          "publicId": "DSC00187",
+          "title": "Royal Mandap Ceremonial Light",
+          "alt": "Royal Mandap Ceremonial Light: Intimate ceremonial emotions illuminated by warm golden floral decor",
+          "exif": "f/1.2 • 1/500s"
+        },
+        {
+          "publicId": "DSC00152-Edit",
+          "title": "The Royal Couple Stance",
+          "alt": "The Royal Couple Stance: High fashion portraiture of the bride and groom framed by heritage architecture",
+          "exif": "f/1.8 • 1/800s"
+        },
+        {
+          "publicId": "DSC09246",
+          "title": "Silk Veil Twilight Breeze",
+          "alt": "Silk Veil Twilight Breeze: Soft twilight breeze carrying the bride veil across natural garden lawn",
+          "exif": "f/2.8 • 1/1250s"
+        },
+        {
+          "publicId": "DSC05560",
+          "title": "The Sacred Union Moments",
+          "alt": "The Sacred Union Moments: Pure emotional candidness captured during the holy rituals",
+          "exif": "f/1.8 • 1/400s"
+        },
+        {
+          "publicId": "DSC06042",
+          "title": "Candid Laughter in Ivory",
+          "alt": "Candid Laughter in Ivory: Unscripted joy and genuine laughter shared between couple",
+          "exif": "f/1.4 • 1/2000s"
+        },
+        {
+          "publicId": "DSC06314",
+          "title": "Groom Fine Art Portrait",
+          "alt": "Groom Fine Art Portrait: Dapper groom portraiture featuring low-angle window light",
+          "exif": "f/1.2 • 1/640s"
+        },
+        {
+          "publicId": "DSC07782",
+          "title": "Night Reception Sparkle",
+          "alt": "Night Reception Sparkle: Shimmering reception lights creating magical bokeh around the dance floor",
+          "exif": "f/2.8 • 1/200s"
+        },
+        {
+          "publicId": "DSC08621",
+          "title": "Bridal Couture Elegance",
+          "alt": "Bridal Couture Elegance: Detail study of hand-embroidered silk attire and traditional jewelry",
+          "exif": "f/3.2 • 1/320s"
+        }
+      ]
+    },
+    {
+      "service": "Maternity",
+      "page": "services/maternity-photography/",
+      "cover": "DSC03900",
+      "match": "exact",
+      "images": [
+        {
+          "publicId": "DSC02478",
+          "title": "Sculptural Maternal Silhouettes",
+          "alt": "Sculptural Maternal Silhouettes: A fine art study of divine motherhood, draped in flowing crimson silk",
+          "exif": "f/1.4 • 1/500s"
+        },
+        {
+          "publicId": "DSC02492",
+          "title": "Ethereal White Linen Draping",
+          "alt": "Ethereal White Linen Draping: Soft diffused natural studio sunlight highlighting maternal grace",
+          "exif": "f/1.4 • 1/640s"
+        },
+        {
+          "publicId": "DSC02698",
+          "title": "Golden Sunset Meadow",
+          "alt": "Golden Sunset Meadow: Outdoor sunset session amidst tall meadow grasses and warm amber beams",
+          "exif": "f/1.8 • 1/2000s"
+        },
+        {
+          "publicId": "DSC03900",
+          "title": "Chiaroscuro Black & Gold",
+          "alt": "Chiaroscuro Black & Gold: Dramatic shadow contrast celebrating divine geometry and maternal strength",
+          "exif": "f/2.0 • 1/250s"
+        },
+        {
+          "publicId": "DSC03938",
+          "title": "Floral Botanical Grace",
+          "alt": "Floral Botanical Grace: Delicate floral styling paired with painterly soft focus lighting",
+          "exif": "f/1.4 • 1/400s"
+        },
+        {
+          "publicId": "DSC03988-Edit",
+          "title": "Crown of Blossoms Monograph",
+          "alt": "Crown of Blossoms Monograph: Regal maternity portrait with hand-crafted floral crown",
+          "exif": "f/1.4 • 1/800s"
+        },
+        {
+          "publicId": "DSC04139",
+          "title": "Soft Blush Organza",
+          "alt": "Soft Blush Organza: Flowing pastel organza gown fluttering in gentle indoor wind effect",
+          "exif": "f/1.8 • 1/500s"
+        },
+        {
+          "publicId": "DSC04927",
+          "title": "Twilight Lake Embrace",
+          "alt": "Twilight Lake Embrace: Serene lakeside reflection during dusk, capturing tranquil moments",
+          "exif": "f/2.0 • 1/1000s"
+        },
+        {
+          "publicId": "DSC04996",
+          "title": "Monochrome Maternal Strength",
+          "alt": "Monochrome Maternal Strength: Pure high-contrast monochrome portrait highlighting maternal contour",
+          "exif": "f/2.8 • 1/320s"
+        },
+        {
+          "publicId": "DSC05640",
+          "title": "Emerald Velvet Elegance",
+          "alt": "Emerald Velvet Elegance: Rich deep emerald hues blending with warm golden background glow",
+          "exif": "f/1.4 • 1/500s"
+        }
+      ]
+    },
+    {
+      "service": "Modeling Shoot",
+      "page": "services/modeling-portfolio-shoot/",
+      "cover": "DSC04834",
+      "match": "exact",
+      "images": [
+        {
+          "publicId": "DSC04834",
+          "title": "Haute Couture Editorial Lookbook",
+          "alt": "Haute Couture Editorial Lookbook: High fashion editorial campaign exploring dramatic poses and bold styling",
+          "exif": "f/1.4 • 1/1600s"
+        },
+        {
+          "publicId": "DSC04935",
+          "title": "Vogue Style Shadow Monograph",
+          "alt": "Vogue Style Shadow Monograph: Avant-garde fashion portraiture featuring strong directional rim lighting",
+          "exif": "f/1.8 • 1/1250s"
+        },
+        {
+          "publicId": "DSC08690",
+          "title": "Modern Architectural Fashion Stance",
+          "alt": "Modern Architectural Fashion Stance: Sculptural silhouette set against minimalist marble architectural backdrop",
+          "exif": "f/1.4 • 1/2000s"
+        }
+      ]
+    },
+    {
+      "service": "Kids & Babies",
+      "page": "services/kids-and-baby-photography/",
+      "cover": "DSC08703",
+      "match": "exact",
+      "images": [
+        {
+          "publicId": "DSC04173",
+          "title": "Little Prince Heirloom Portrait",
+          "alt": "Little Prince Heirloom Portrait: Heirloom portrait of pure childhood innocence and tender expressions",
+          "exif": "f/1.4 • 1/800s"
+        },
+        {
+          "publicId": "DSC05095",
+          "title": "Tender Newborn Warmth",
+          "alt": "Tender Newborn Warmth: Warm intimate baby portraiture framed against soft rich studio tones",
+          "exif": "f/1.4 • 1/500s"
+        },
+        {
+          "publicId": "DSC06961",
+          "title": "The Joyful Angelic Smile",
+          "alt": "The Joyful Angelic Smile: Soft natural light portraiture capturing pure unscripted smiles",
+          "exif": "f/1.8 • 1/1000s"
+        },
+        {
+          "publicId": "DSC08703",
+          "title": "The Sacred Ear-Piercing Ceremony",
+          "alt": "The Sacred Ear-Piercing Ceremony: A sacred traditional ear-piercing ritual, capturing pure emotional innocence, family heritage, and tender moments",
+          "exif": "f/1.4 • 1/640s"
+        }
+      ]
+    },
+    {
+      "service": "Outdoor Shoots",
+      "page": "services/outdoor-photoshoot/",
+      "cover": "DSC01520",
+      "match": "exact for outdoor; closest for pre-wedding (no separate pre-wedding folder)",
+      "images": [
+        {
+          "publicId": "DSC01520",
+          "title": "Golden Sunset Horizon",
+          "alt": "Golden Sunset Horizon: Cinematic landscape portraiture capturing golden sun rays over horizon",
+          "exif": "f/4.0 • 1/1000s"
+        },
+        {
+          "publicId": "DSC02261",
+          "title": "Mist Forest Romance",
+          "alt": "Mist Forest Romance: Atmospheric forest session enveloped in gentle dawn mist",
+          "exif": "f/1.4 • 1/800s"
+        },
+        {
+          "publicId": "DSC06798",
+          "title": "Coastal Rocks & Ocean Breeze",
+          "alt": "Coastal Rocks & Ocean Breeze: Dramatic sea waves crashing against ancient granite rocks",
+          "exif": "f/5.6 • 1/500s"
+        },
+        {
+          "publicId": "DSC06971",
+          "title": "Emerald Valley Sunset",
+          "alt": "Emerald Valley Sunset: Lush green tea estate hills bathed in late afternoon warmth",
+          "exif": "f/1.8 • 1/1250s"
+        },
+        {
+          "publicId": "DSC07159",
+          "title": "The Open Field Silhouette",
+          "alt": "The Open Field Silhouette: Minimalist outdoor composition emphasizing endless sky and open space",
+          "exif": "f/2.8 • 1/2000s"
+        },
+        {
+          "publicId": "DSC09237",
+          "title": "Dusk Glow Over Horizon",
+          "alt": "Dusk Glow Over Horizon: Twilight sky hues transitioning from deep violet to soft gold",
+          "exif": "f/1.4 • 1/400s"
+        },
+        {
+          "publicId": "IMG_1403",
+          "title": "The Serene Promenade",
+          "alt": "The Serene Promenade: Candid stroll along scenic palm-lined walkway",
+          "exif": "f/1.8 • 1/1600s"
+        }
+      ]
+    },
+    {
+      "service": "Special Collections",
+      "page": "services/special-collections/",
+      "cover": "DSC05162",
+      "match": "exact",
+      "images": [
+        {
+          "publicId": "DSC05162",
+          "title": "Kerala Backwater Houseboat Serenity",
+          "alt": "Kerala Backwater Houseboat Serenity: Tranquil waters of Alleppey reflecting palm trees and wooden traditional boats",
+          "exif": "f/4.0 • 1/1000s"
+        },
+        {
+          "publicId": "DSC05344",
+          "title": "Palm Canopy Chiaroscuro",
+          "alt": "Palm Canopy Chiaroscuro: Dappled sunlight filtering through ancient coconut grove canopy",
+          "exif": "f/1.4 • 1/2000s"
+        },
+        {
+          "publicId": "DSC05464",
+          "title": "Mist Over Munnar Tea Slopes",
+          "alt": "Mist Over Munnar Tea Slopes: Rolling emerald tea hills enveloped in early morning mountain mist",
+          "exif": "f/5.6 • 1/640s"
+        },
+        {
+          "publicId": "DSC05469",
+          "title": "The Golden Lagoon Reflections",
+          "alt": "The Golden Lagoon Reflections: Mirror-like water reflections during golden hour backwater cruise",
+          "exif": "f/2.0 • 1/1250s"
+        },
+        {
+          "publicId": "DSC05655",
+          "title": "Heritage Kathakali & Temple Architecture",
+          "alt": "Heritage Kathakali & Temple Architecture: Fine art study of Kerala classical heritage and temple wood carvings",
+          "exif": "f/1.4 • 1/400s"
+        },
+        {
+          "publicId": "DSC05664",
+          "title": "Chinese Fishing Nets at Sunset",
+          "alt": "Chinese Fishing Nets at Sunset: Iconic cantilevered fishing nets silhouetted against fiery orange dusk sky",
+          "exif": "f/2.8 • 1/2000s"
+        }
+      ]
+    },
+    {
+      "service": "Pets",
+      "page": "services/pet-photography/",
+      "cover": "DSC03513",
+      "match": "exact",
+      "images": [
+        {
+          "publicId": "DSC03513",
+          "title": "Golden Hour Companion",
+          "alt": "Golden Hour Companion: A tender portrait capturing the bond between pet and family in warm golden light",
+          "exif": "f/1.4 • 1/500s"
+        },
+        {
+          "publicId": "DSC03524",
+          "title": "Playful Spirit",
+          "alt": "Playful Spirit: Pure joy and energy captured in a single frame — personality in every pixel",
+          "exif": "f/2 • 1/800s"
+        },
+        {
+          "publicId": "DSC03526",
+          "title": "Regal Paws",
+          "alt": "Regal Paws: Fine art pet portraiture — regal, dignified, and full of character",
+          "exif": "f/1.8 • 1/640s"
+        },
+        {
+          "publicId": "DSC09250-2",
+          "title": "Unconditional Love",
+          "alt": "Unconditional Love: The purest form of love — a timeless portrait of a furry family member",
+          "exif": "f/2.2 • 1/400s"
+        }
+      ]
+    },
+    {
+      "service": "Festival <city>",
+      "page": "services/festival-and-event-photography/",
+      "cover": "DSC08519",
+      "match": "closest — event coverage uses the Festival collection, as there is no separate corporate-event folder",
+      "images": [
+        {
+          "publicId": "DSC08452",
+          "title": "Festival Opening Ceremony",
+          "alt": "Festival Opening Ceremony: The grand opening of the Vellore festival — a burst of colour, music and tradition",
+          "exif": "f/2.8 • 1/1000s"
+        },
+        {
+          "publicId": "DSC08455",
+          "title": "Colours of Celebration",
+          "alt": "Colours of Celebration: Vibrant hues and joyful faces that define the spirit of the Vellore festival",
+          "exif": "f/1.8 • 1/800s"
+        },
+        {
+          "publicId": "DSC08463",
+          "title": "Cultural Heritage",
+          "alt": "Cultural Heritage: Traditional culture on full display — heritage that lives and breathes in celebration",
+          "exif": "f/3.5 • 1/500s"
+        },
+        {
+          "publicId": "DSC08519",
+          "title": "Festival Twilight",
+          "alt": "Festival Twilight: As dusk falls, the festival comes alive with light, sound and sheer energy",
+          "exif": "f/1.4 • 1/200s"
+        },
+        {
+          "publicId": "DSC08523",
+          "title": "Spirit of Vellore",
+          "alt": "Spirit of Vellore: The beating heart of the festival — people, passion and the art of living",
+          "exif": "f/2.8 • 1/640s"
+        },
+        {
+          "publicId": "DSC08530",
+          "title": "Joyful Gathering",
+          "alt": "Joyful Gathering: Community, togetherness and laughter — the true meaning of festival captured in one frame",
+          "exif": "f/2 • 1/800s"
+        },
+        {
+          "publicId": "DSC08539",
+          "title": "Grand Finale",
+          "alt": "Grand Finale: The grand finale — an unforgettable crescendo of celebration, emotion and joy",
+          "exif": "f/2.8 • 1/500s"
+        }
+      ]
+    }
+  ],
+  "pageHeroImages": {
+    "about/": "DSC06314",
+    "services/": "DSC05560",
+    "portfolio/": "DSC00187",
+    "process/": "DSC08621",
+    "testimonials/": "DSC06042",
+    "faq/": "DSC04173",
+    "contact/": "DSC07782",
+    "privacy-policy/": "DSC05469",
+    "terms-and-conditions/": "DSC05344",
+    "404.html": "DSC09237"
+  }
+}
